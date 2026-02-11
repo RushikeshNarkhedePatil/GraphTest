@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GraphTest", "GraphTest\GraphTest.csproj", "{81D8AD26-4E88-4F52-849E-79BFEF80B21A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81D8AD26-4E88-4F52-849E-79BFEF80B21A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81D8AD26-4E88-4F52-849E-79BFEF80B21A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81D8AD26-4E88-4F52-849E-79BFEF80B21A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81D8AD26-4E88-4F52-849E-79BFEF80B21A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58F436E3-4900-46D0-80BA-52FADB965004}
+	EndGlobalSection
+EndGlobal
