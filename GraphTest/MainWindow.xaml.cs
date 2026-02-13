@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -23,7 +23,16 @@ namespace GraphTest
         public MainWindow()
         {
             InitializeComponent();
-            DataContext = new MainViewModel();
+            var viewModel = new MainViewModel();
+            
+            // To change the number of graphs dynamically, set NumberOfGraphs property:
+            // viewModel.NumberOfGraphs = 10; // Example: Show 10 graphs instead of default 8
+            
+            // To change the number of records (default is 10-50):
+            // viewModel.MinRecords = 15;
+            // viewModel.MaxRecords = 30;
+            
+            DataContext = viewModel;
         }
     }
 }
